@@ -2,19 +2,19 @@
   "languages": [
     [
       "typescript",
-      40
+      38
     ],
     [
       "kotlin",
-      21
+      25
     ],
     [
       "javascript",
-      12
+      11
     ],
     [
       "python",
-      10
+      9
     ],
     [
       "html",
@@ -22,11 +22,10 @@
     ],
     [
       "css",
-      7
+      6
     ]
   ],
   "series": [
-    0,
     0,
     32,
     90,
@@ -37,7 +36,8 @@
     161,
     42,
     72,
-    286
+    318,
+    59
   ],
   "counters": [
     [
@@ -57,5 +57,5 @@
       "TABS OPEN RIGHT NOW"
     ]
   ],
-  "updated_at": "2026-12-31T14:15:39Z"
+  "updated_at": "2027-01-01T14:49:13Z"
 }
